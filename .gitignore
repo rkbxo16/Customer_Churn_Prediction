@@ -205,3 +205,15 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Ignore raw data
+data/raw/
+
+# Ignore all csv files
+*.csv
+
+# Allow processed dataset
+!data/processed/clean_data.csv
+
+# Ignore model files (optional)
+# models/
